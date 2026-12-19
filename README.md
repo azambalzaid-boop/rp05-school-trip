@@ -20,12 +20,4 @@ School Trip Seat Booking helps students book a seat on the 45-seat school trip b
 
 3. Ask a teammate to review and approve the pull request; she merges it, never you.
 
-## Team
 
-Name 1 - Product Owner
-
-Name 2 - Software Developer
-
-Name 3 - QA Tester
-
-Name 4 - QA Engineer
